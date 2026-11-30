@@ -2,7 +2,6 @@ BU-COS 209 - GROUP 10
 Project Name: CampusFind – Campus Lost and Found System
 Project Type: Web-Based Application
 
-
 1. Product Overview
 Product Name: CampusFind
 Description: CampusFind is a web-based platform designed to help students and staff report, locate and recover lost belongings within a university environment. A platorm will be made where users can report items they have lost or items they have found. Other users can browse these reports, search for specific belongings and contact the person who submitted a report.
